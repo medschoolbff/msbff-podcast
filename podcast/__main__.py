@@ -13,8 +13,8 @@ import shutil
 from email.utils import format_datetime
 from pathlib import Path
 
-from . import feed, media, news, pick, state, tts, writer, youtube
-from .config import ASSETS, BUILD, DOCS, load_config, now, read_json, write_json
+from . import feed, media, news, pick, state, tts, voices, writer, youtube
+from .config import ASSETS, BUILD, DATA, DOCS, load_config, now, read_json, write_json
 
 
 def release_url(tag: str, name: str) -> str:
@@ -37,16 +37,24 @@ def cmd_draft(args) -> None:
         write_json(out / "stories.json", stories)
         print(f"  picked {len(stories)} stories")
 
-    script = writer.write_script(cfg, choice, stories, feedback=args.feedback or "")
-    write_json(out / "script.draft.json", script)
-    print(f"  script: {len(script['lines'])} lines")
-
-    report = writer.fact_check(cfg, script)
-    changes = writer.apply_fixes(script, report)
-    second = None
-    if changes:
-        second = writer.fact_check(cfg, script)
-        changes += writer.apply_fixes(script, second)
+    approved = DATA / "scripts" / f"{choice['topic']['id']}.json"
+    if approved.exists() and not args.feedback:
+        # A script Dr. Sarah already approved word for word: check it, but never rewrite it.
+        script = read_json(approved, None)
+        writer.validate(script)
+        print(f"  using approved script {approved.name}: {len(script['lines'])} lines")
+        report = writer.fact_check(cfg, script)
+        second, changes = None, []
+    else:
+        script = writer.write_script(cfg, choice, stories, feedback=args.feedback or "")
+        write_json(out / "script.draft.json", script)
+        print(f"  script: {len(script['lines'])} lines")
+        report = writer.fact_check(cfg, script)
+        changes = writer.apply_fixes(script, report)
+        second = None
+        if changes:
+            second = writer.fact_check(cfg, script)
+            changes += writer.apply_fixes(script, second)
     write_json(out / "factcheck.json", {"first": report, "second": second, "changes": changes})
     write_json(out / "script.json", script)
     print(f"  fact-check: {report.get('verdict')} · {len(changes)} fixes")
@@ -177,6 +185,12 @@ def cmd_reject(args) -> None:
     print(f"rejected {args.tag}" + (f"; topic {topic} is back in the queue" if topic else ""))
 
 
+def cmd_voices(args) -> None:
+    cfg = load_config()
+    made = voices.make_samples(cfg, BUILD / "voices")
+    print(f"made {len(made)} samples")
+
+
 def cmd_site(args) -> None:
     cfg = load_config()
     if not (DOCS / "cover.png").exists():
@@ -194,6 +208,7 @@ def main() -> None:
     pu.add_argument("--summary"); pu.set_defaults(fn=cmd_publish)
     r = sub.add_parser("reject"); r.add_argument("--tag", required=True); r.set_defaults(fn=cmd_reject)
     s = sub.add_parser("site"); s.set_defaults(fn=cmd_site)
+    v = sub.add_parser("voices"); v.set_defaults(fn=cmd_voices)
     args = p.parse_args()
     args.fn(args)
 

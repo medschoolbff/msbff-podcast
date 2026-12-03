@@ -1,0 +1,32 @@
+# Makes short samples of every OpenAI voice reading a Jess line and a Dr. Kim line,
+# so you can pick the voices you like. Run it from the Actions tab.
+name: Voice samples
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+      - name: Record samples
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python -m podcast voices
+      - name: Post them
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete voice-samples --yes --cleanup-tag 2>/dev/null || true
+          gh release create voice-samples --prerelease --title "Voice samples" \
+            --notes "Tap a file to listen. jess-*.mp3 = Jess's line, kim-*.mp3 = Dr. Kim's line. The word after the dash is the voice name." \
+            build/voices/*.mp3

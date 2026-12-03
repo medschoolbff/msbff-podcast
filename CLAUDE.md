@@ -14,6 +14,8 @@ Med School BFF Daily: an automated, physician-approved daily podcast. Two fictio
    (re-dispatches draft.yml with same topic + feedback).
 
 ## Files
+- `data/scripts/<topic_id>.json`: a script Dr. Sarah approved word for word in chat. `draft` uses it as-is (fact-check only flags, never rewrites) unless `--feedback` is given.
+- `python -m podcast voices` / `.github/workflows/voices.yml`: samples every OpenAI voice so she can pick host voices.
 - `config.yaml` show settings, hosts/voices, models. `data/topics.yaml` curriculum queue. `data/feeds.yaml` news feeds.
 - `data/state.json` used + pending topics. `data/episodes.json` published episodes (source of truth for the feed).
 - `docs/` is GitHub Pages: feed.xml, index.html, cover.png. Audio is served from GitHub release assets.
@@ -21,7 +23,7 @@ Med School BFF Daily: an automated, physician-approved daily podcast. Two fictio
 
 ## Content rules that must never be weakened (they are in prompts/script.md + factcheck.md)
 Gen Z voice + analogies; plain language then detail; fictional patients only (HIPAA); never invite listeners to share patient
-details; never tell nurses what to order; not condescending; spell out abbreviations; generic + current brand names;
+details; never tell nurses what to order; not condescending; spell out abbreviations; generic + current brand names (never Vasostrict or Solu-Cortef); explain jargon like "crystalloids" in plain words;
 **no specific doses, infusion rates or hard cutoffs listeners could copy**; never "explain like I'm 5"; never "you asked"
 unless a real question was given; no character named Layla and no Indian names; disclaimer appended to every episode;
 the owner approves every episode before it is public.

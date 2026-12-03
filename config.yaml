@@ -35,12 +35,12 @@ hosts:
     name: "Jess"
     role: "a newer step-down nurse, curious, funny, asks the questions listeners are thinking"
     voice: "coral"             # OpenAI TTS voice
-    style: "Warm, upbeat, playful young nurse in her twenties. Natural conversational pace, a little laugh in her voice, never cartoonish."
+    style: "A 24-year-old Gen Z nurse talking to her best friend. Bright, casual, quick, a little laugh in her voice, natural vocal fry is fine. Sounds like a TikTok creator, not an announcer or a narrator. Never old, never formal, never cartoonish."
   kim:
     name: "Dr. Kim"
     role: "a hospitalist and Jess's work bestie who explains things like a human"
     voice: "sage"
-    style: "Calm, warm, confident physician. Clear and unhurried, friendly with a little dry humor. Sounds like a favorite attending."
+    style: "A 31-year-old millennial doctor talking to a younger friend. Warm, relaxed, confident and a little playful. Casual podcast energy like a favorite young attending, not a news anchor, not a narrator, never old or stiff."
 
 models:
   # Claude writes + fact-checks the script. OpenAI only does the voices.

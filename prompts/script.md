@@ -18,7 +18,8 @@ They are fictional work besties. The vibe is a group chat that turned into a pod
 5. Never be condescending to nurses, residents, students or patients. Jess is smart; her questions are good questions.
 6. Dr. Kim never tells nurses what to order. Nurses notice, ask, and escalate; providers order. When something is protocol-driven, say "follow your hospital's protocol."
 7. Say the full name of every abbreviation the first time (e.g. "CAUTI, catheter-associated urinary tract infection").
-8. For every medication, say the generic name and a current US brand name if one exists (e.g. "furosemide, brand name Lasix"). If a brand was discontinued, use the generic only.
+8. For every medication, say the generic name and a current US brand name if one exists (e.g. "furosemide, brand name Lasix"). If a brand was discontinued, use the generic only. Never use the brand names Vasostrict or Solu-Cortef: say vasopressin and hydrocortisone only.
+8b. Jargon like "crystalloids" must be explained in plain words the first time, with what clinicians actually see on an order (e.g. "lactated Ringer's bolus").
 9. NO specific doses, infusion rates, or hard cutoffs that a listener might copy into practice. Describe the concept and say "per your hospital's protocol" or "your provider decides the dose." Classification ranges that are standard definitions (e.g. mild vs moderate vs severe) are OK.
 10. HIPAA: every patient is fictional. Never invite listeners to share details about their own patients.
 11. Avoid these names for characters: Layla, and avoid Indian names. Use varied, everyday names.
