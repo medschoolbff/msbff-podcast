@@ -1,0 +1,377 @@
+{
+  "title": "Sepsis: When Your Body's Sprinklers Flood the Whole House",
+  "description": "It's 3 a.m. and Walter's \"simple UTI\" isn't simple anymore. Jess and Dr. Kim walk through sepsis in the first hour using the 2026 Surviving Sepsis Campaign guidelines: how to catch it early, cultures, antibiotic timing, fluids, lactate and when to escalate, plus a rapid-fire resident corner. Fictional cases for education only. Not medical advice.",
+  "hashtags": [
+    "#nursingstudent",
+    "#medstudent",
+    "#NCLEX",
+    "#sepsis",
+    "#nursetok"
+  ],
+  "lines": [
+    {
+      "speaker": "jess",
+      "text": "Okay, story time. It's 3 a.m. on step-down and I have Walter. He's 71, admitted for a urinary tract infection, a UTI. Supposed to be the easy admission. At midnight he was literally showing me pictures of his tomato plants."
+    },
+    {
+      "speaker": "kim",
+      "text": "And now?"
+    },
+    {
+      "speaker": "jess",
+      "text": "Now he's confused, breathing fast, heart rate climbing, his knees look blotchy and his hands are cold. And I'm standing there like… this is not a simple UTI anymore."
+    },
+    {
+      "speaker": "kim",
+      "text": "Your gut is right, and that gut feeling is real clinical data. Welcome to Med School BFF Daily. I'm Dr. Kim, a hospitalist."
+    },
+    {
+      "speaker": "jess",
+      "text": "And I'm Jess, a step-down nurse, currently sweating. Today is sepsis, the first hour. This one's big for the NCLEX, the National Council Licensure Examination, the USMLE, the United States Medical Licensing Examination, and the PANCE, the Physician Assistant National Certifying Exam."
+    },
+    {
+      "speaker": "kim",
+      "text": "Okay, here's our analogy for the whole episode. Your body is a house with a really intense fire sprinkler system. That sprinkler system is your immune system."
+    },
+    {
+      "speaker": "jess",
+      "text": "Okay, I'm picturing it."
+    },
+    {
+      "speaker": "kim",
+      "text": "An infection is a small fire in one room. For Walter, it started in the bladder. Normally the sprinklers in that one room turn on, the fire goes out, done."
+    },
+    {
+      "speaker": "jess",
+      "text": "And sepsis is…"
+    },
+    {
+      "speaker": "kim",
+      "text": "Sepsis is when the sprinkler system panics and turns on in every single room. Now the whole house is flooding, and the water damage is hurting the house more than the original fire."
+    },
+    {
+      "speaker": "jess",
+      "text": "No because that's actually so good. So the fire is the infection, but the flood is the body's own response."
+    },
+    {
+      "speaker": "kim",
+      "text": "Exactly. The official definition, from the Sepsis-3 consensus, is life-threatening organ dysfunction caused by a dysregulated host response to infection. \"Dysregulated\" is the sprinklers going off everywhere."
+    },
+    {
+      "speaker": "jess",
+      "text": "And the water damage is the organs."
+    },
+    {
+      "speaker": "kim",
+      "text": "Yes. Inflammation makes blood vessels leaky and wide, so blood pressure drops, and organs like the brain, kidneys and lungs don't get the blood flow they need. That's why Walter is confused. His brain is sitting in a flooded room."
+    },
+    {
+      "speaker": "jess",
+      "text": "Okay, part one. How do I catch it early? Because early sepsis lowkey looks like a lot of things."
+    },
+    {
+      "speaker": "kim",
+      "text": "It does. Look for a fast heart rate, fast breathing, a fever or a low temperature, new confusion, low blood pressure, cool or mottled skin, and peeing less. One of those alone is a little drip. A cluster is water coming through the ceiling."
+    },
+    {
+      "speaker": "jess",
+      "text": "And then there are all the scoring tools, which I always mix up."
+    },
+    {
+      "speaker": "kim",
+      "text": "Totally fair. SIRS is the systemic inflammatory response syndrome criteria. qSOFA is the quick Sequential Organ Failure Assessment. NEWS is the National Early Warning Score, NEWS2 is its updated version, and MEWS is the Modified Early Warning Score. The 2026 Surviving Sepsis Campaign guidelines recommend NEWS, NEWS2, MEWS or SIRS over qSOFA as your single screening tool, because qSOFA misses too many people."
+    },
+    {
+      "speaker": "jess",
+      "text": "So the screening tool is the smoke detector, not the fire investigator."
+    },
+    {
+      "speaker": "kim",
+      "text": "Perfect. Use your hospital's screening tool. If it goes off, or you're just worried, tell the provider. You don't have to be sure it's sepsis to speak up."
+    },
+    {
+      "speaker": "jess",
+      "text": "Okay, I'm worried about Walter. What's my first move?"
+    },
+    {
+      "speaker": "kim",
+      "text": "Eyes on the patient. Recheck a full set of vitals, then call the provider with a clear report. Something like, \"I'm worried about possible sepsis. Here's what changed, here's what I'm seeing.\" The provider decides the orders, and you can anticipate what's coming."
+    },
+    {
+      "speaker": "jess",
+      "text": "Like cultures. Why do those matter so much?"
+    },
+    {
+      "speaker": "kim",
+      "text": "Part two. Cultures are the fire investigator. They tell us what started the fire, meaning which bug, and which antibiotics will actually work on it."
+    },
+    {
+      "speaker": "jess",
+      "text": "And we get them before antibiotics, right?"
+    },
+    {
+      "speaker": "kim",
+      "text": "The 2026 guidelines recommend blood cultures as soon as possible, ideally before antibiotics. Once antibiotics are in, cultures can come back negative and the evidence is gone. Usually that's more than one set, from different sites. Follow your hospital's protocol on how."
+    },
+    {
+      "speaker": "jess",
+      "text": "But if I've been hunting for a vein for twenty minutes and he's getting worse…"
+    },
+    {
+      "speaker": "kim",
+      "text": "Then tell the provider. Cultures should never cause a big delay in antibiotics. And depending on where the fire started, the team may also want urine, sputum or wound cultures."
+    },
+    {
+      "speaker": "jess",
+      "text": "Okay. Antibiotics. This feels like the main event."
+    },
+    {
+      "speaker": "kim",
+      "text": "It is. Antibiotics are the fire department putting out the actual fire. The 2026 guidelines recommend giving them immediately, ideally within one hour, for possible, probable or definite septic shock, and for probable or definite sepsis. For possible sepsis without shock, they suggest a quick, time-limited workup, then antibiotics within three hours of first suspecting sepsis if the concern for infection is still there."
+    },
+    {
+      "speaker": "jess",
+      "text": "So the more the house is flooding, the faster the clock."
+    },
+    {
+      "speaker": "kim",
+      "text": "Exactly. The first antibiotics are usually broad-spectrum, meaning they cover lots of possible bugs, because we don't have the investigator's report yet. Once the cultures come back, the team narrows it down. That's called de-escalation."
+    },
+    {
+      "speaker": "jess",
+      "text": "Where do nurses fit in?"
+    },
+    {
+      "speaker": "kim",
+      "text": "Everywhere. Check allergies before the first dose. Know what's ordered and when. Make sure it's actually available, hung on time, and not sliding down the to-do list. Many hospitals treat that first antibiotic as a time-critical medication, so follow your protocol."
+    },
+    {
+      "speaker": "jess",
+      "text": "Got it. The fire truck can't be stuck in traffic."
+    },
+    {
+      "speaker": "kim",
+      "text": "Love that. And one more piece: source control. Sometimes someone has to physically remove what's burning, like draining an abscess, relieving a blockage, or taking out an infected line or device. Antibiotics alone can't do that, so that's a team conversation."
+    },
+    {
+      "speaker": "jess",
+      "text": "Okay. Now Walter's blood pressure is dipping. Do we just blast fluids?"
+    },
+    {
+      "speaker": "kim",
+      "text": "Part three. Remember the pipes. The blood vessels are leaky and stretched wide, so there isn't enough water pressure to reach every room. Fluids help refill the pipes."
+    },
+    {
+      "speaker": "jess",
+      "text": "So fluids bring the water pressure back."
+    },
+    {
+      "speaker": "kim",
+      "text": "Right. For sepsis with poor blood flow to the organs, or septic shock, the guidelines suggest a weight-based amount of IV fluid in the first few hours. The basic fluids we use, like normal saline and lactated Ringer's, are called crystalloids. You'll hear that word on exams, but on a real order you'll just see \"lactated Ringer's bolus\" or \"normal saline bolus.\" Your provider picks the amount and how fast, and your protocol guides how it's given."
+    },
+    {
+      "speaker": "jess",
+      "text": "And which one?"
+    },
+    {
+      "speaker": "kim",
+      "text": "The guidelines suggest lactated Ringer's, or similar fluids called balanced crystalloids, over normal saline, because they're closer to what's naturally in your blood. And the key is reassessing after. Never hang a bag and walk away."
+    },
+    {
+      "speaker": "jess",
+      "text": "What does reassessing actually look like?"
+    },
+    {
+      "speaker": "kim",
+      "text": "Blood pressure, heart rate, breathing, mental status, skin color and temperature, capillary refill and urine output. Listen to the lungs too, and watch for fluid overload, especially in people with heart or kidney disease. You don't want to refill the pipes and flood the basement."
+    },
+    {
+      "speaker": "jess",
+      "text": "So I look at the actual human, not just the monitor."
+    },
+    {
+      "speaker": "kim",
+      "text": "Always the human first. And if blood pressure stays low even after fluids, the provider may start a vasopressor, a medicine that tightens the blood vessels back up. The first-line choice is norepinephrine, brand name Levophed. That usually means a higher level of care, so the intensive care unit, or ICU, team often gets involved."
+    },
+    {
+      "speaker": "jess",
+      "text": "Okay, lactate. I hear about it constantly and I never fully get it."
+    },
+    {
+      "speaker": "kim",
+      "text": "Lactate is the carbon monoxide detector. When tissues aren't getting enough oxygen, cells switch to a backup energy mode and make more lactate. A high level tells you some rooms aren't getting enough air, even before anything looks dramatic."
+    },
+    {
+      "speaker": "jess",
+      "text": "So if Walter's lactate is high, that's bad."
+    },
+    {
+      "speaker": "kim",
+      "text": "It's a warning sign that tissues may not be getting enough blood flow. It's not a diagnosis on its own, because other things can raise it too. The guidelines suggest repeating it to help guide resuscitation, so you can see whether it's coming down. But it's not a reason to keep pouring in fluid until the number is normal. The team individualizes that."
+    },
+    {
+      "speaker": "jess",
+      "text": "So the first lactate is the alarm, and the repeat tells me if the ventilation is working."
+    },
+    {
+      "speaker": "kim",
+      "text": "Honestly better than my version."
+    },
+    {
+      "speaker": "jess",
+      "text": "Last thing. When do I escalate? Because newer nurses really worry about bugging people."
+    },
+    {
+      "speaker": "kim",
+      "text": "You are not bugging anyone. Escalating is pulling the fire alarm on purpose. Do it when your screening tool fires, when someone looks worse, when blood pressure drops, when mental status changes, or when your gut says something's off."
+    },
+    {
+      "speaker": "jess",
+      "text": "And if the provider doesn't call back?"
+    },
+    {
+      "speaker": "kim",
+      "text": "Use your chain of command and your hospital's rapid response team. That's exactly what rapid response is for. Nobody gets points for waiting politely while a patient gets sicker."
+    },
+    {
+      "speaker": "jess",
+      "text": "Okay, that makes me feel better. So back to Walter. We caught the pattern, called the provider, got cultures, antibiotics started on time, fluids went in, we reassessed, and the lactate was repeated."
+    },
+    {
+      "speaker": "kim",
+      "text": "And he went to a higher level of care early, because you noticed. The sprinklers are calming down and the fire department is on it. That's the win."
+    },
+    {
+      "speaker": "jess",
+      "text": "Okay, before the recap, the med students and residents in my comments are going to want the attending-level stuff."
+    },
+    {
+      "speaker": "kim",
+      "text": "Rapid-fire round. This is what I'd ask on rounds. First: what's the Sepsis-3 definition of septic shock?"
+    },
+    {
+      "speaker": "jess",
+      "text": "Ooh, put me on the spot."
+    },
+    {
+      "speaker": "kim",
+      "text": "Septic shock is sepsis where you need vasopressors to keep the mean arterial pressure at 65 or higher, and the lactate is above 2, even after adequate fluids. And sepsis itself is defined as an acute rise of 2 or more points on the SOFA score, the Sequential Organ Failure Assessment, from an infection. In our house, that's when the flood is so bad the pipes can't hold pressure on their own anymore."
+    },
+    {
+      "speaker": "kim",
+      "text": "Next. Your patient needs norepinephrine, but there's no central line yet. Do you wait?"
+    },
+    {
+      "speaker": "jess",
+      "text": "I feel like the old answer was yes."
+    },
+    {
+      "speaker": "kim",
+      "text": "The 2026 guidelines suggest starting vasopressors through a peripheral IV rather than delaying until central access is in. You don't wait for the perfect fire hose while the house floods. Follow your hospital's protocol for monitoring the IV site."
+    },
+    {
+      "speaker": "kim",
+      "text": "Next. Norepinephrine needs keep climbing. What's the next move?"
+    },
+    {
+      "speaker": "jess",
+      "text": "Add something?"
+    },
+    {
+      "speaker": "kim",
+      "text": "The guidelines suggest adding vasopressin when norepinephrine needs keep climbing. It works on a different receptor, like calling a second fire company with different equipment. And in septic shock, they also suggest IV steroids, usually hydrocortisone. The team picks the dose."
+    },
+    {
+      "speaker": "kim",
+      "text": "Next. How do you tell if your fluids are actually working, besides blood pressure?"
+    },
+    {
+      "speaker": "jess",
+      "text": "Lactate?"
+    },
+    {
+      "speaker": "kim",
+      "text": "Lactate's one. The guidelines also suggest using capillary refill time, how fast color comes back after you press on a fingertip, as an add-on measure of perfusion. It's free, it's fast, and you can do it at the bedside. It's like checking whether water is actually reaching the upstairs faucets."
+    },
+    {
+      "speaker": "kim",
+      "text": "Next. Albumin or crystalloids?"
+    },
+    {
+      "speaker": "jess",
+      "text": "I'm guessing crystalloids, since we've said it ten times."
+    },
+    {
+      "speaker": "kim",
+      "text": "Correct. Basic IV fluids like lactated Ringer's and normal saline come first, and the guidelines suggest using them alone rather than adding albumin, which is a protein-based fluid."
+    },
+    {
+      "speaker": "kim",
+      "text": "Last one. When do you stop antibiotics?"
+    },
+    {
+      "speaker": "jess",
+      "text": "When the course is done?"
+    },
+    {
+      "speaker": "kim",
+      "text": "That's part of it. The 2026 guidelines suggest that when source control is adequate but the right duration isn't clear, you use procalcitonin plus your clinical judgment to decide when to stop, not judgment alone. Procalcitonin is a blood marker that tends to fall as bacterial infection settles. Once the fire's out, you send the trucks home."
+    },
+    {
+      "speaker": "jess",
+      "text": "Okay, that was a lot of pimp, I mean, attending questions, but I actually followed it."
+    },
+    {
+      "speaker": "jess",
+      "text": "Okay, three-point recap please."
+    },
+    {
+      "speaker": "kim",
+      "text": "One: catch the flood early. Sepsis is life-threatening organ dysfunction from the body's overreaction to infection. A cluster of changes plus your gut means you speak up, even if you're not sure."
+    },
+    {
+      "speaker": "kim",
+      "text": "Two: the first moves happen together, not one at a time. Cultures as soon as possible without delaying antibiotics, antibiotics fast, fluids for low blood pressure or poor blood flow, and lactate to help guide reassessment. If blood pressure won't hold, vasopressors can start peripherally, and vasopressin and steroids are the next steps your team may add. Providers order, and you follow your hospital's protocol."
+    },
+    {
+      "speaker": "kim",
+      "text": "Three: reassess and escalate. Look at the patient, not just the monitor, and call rapid response if things are sliding."
+    },
+    {
+      "speaker": "jess",
+      "text": "Love it. Tomorrow we're doing arterial blood gases, ABGs, in four steps, so you can stop panic-reading them. See you then, besties."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026 (SCCM)",
+      "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+    },
+    {
+      "title": "The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3), JAMA 2016",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2492881"
+    },
+    {
+      "title": "CDC: Caring for Patients with Sepsis",
+      "url": "https://www.cdc.gov/sepsis/hcp/clinical-care/index.html"
+    },
+    {
+      "title": "DailyMed: LEVOPHED (norepinephrine bitartrate) injection",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c7dd2b0-cc10-4db6-bf56-6eb154ebeb10"
+    }
+  ],
+  "key_claims": [
+    "SSC 2026 recommends NEWS, NEWS2, MEWS or SIRS over qSOFA as a single screening tool",
+    "SSC 2026 recommends blood cultures as soon as possible, ideally before antimicrobials",
+    "SSC 2026: antimicrobials immediately, ideally within 1 hour, for possible/probable/definite septic shock and probable/definite sepsis; for possible sepsis without shock, time-limited workup and antimicrobials within 3 hours if concern persists",
+    "SSC 2026 suggests balanced crystalloids over 0.9% saline",
+    "SSC 2026 suggests serial lactate to guide resuscitation, not fluid until lactate normalizes",
+    "Norepinephrine is first-line vasopressor; brand Levophed is marketed in the US",
+    "Sepsis-3: septic shock = vasopressors to keep MAP at least 65 and lactate above 2 despite adequate fluids; sepsis = acute SOFA rise of 2 or more from infection",
+    "SSC 2026 suggests starting vasopressors peripherally rather than delaying for central access",
+    "SSC 2026 suggests adding vasopressin when norepinephrine requirements escalate, and IV corticosteroids in septic shock",
+    "SSC 2026 suggests capillary refill time as an adjunct measure of perfusion",
+    "SSC 2026 suggests crystalloids alone over adding albumin",
+    "SSC 2026 suggests procalcitonin plus clinical evaluation to decide when to stop antimicrobials when duration is unclear and source control is adequate"
+  ]
+}
