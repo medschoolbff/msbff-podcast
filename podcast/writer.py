@@ -80,9 +80,27 @@ def apply_fixes(script: dict, report: dict) -> list[str]:
 def pick_clip(cfg: dict, script: dict) -> dict:
     lo, hi = cfg["episode"]["clip_seconds"]
     numbered = "\n".join(f"{i}: {ln['speaker']}: {ln['text']}" for i, ln in enumerate(script["lines"]))
-    clip = ask_json(model=cfg["models"]["writer"], system=prompt("clip", min_s=lo, max_s=hi, numbered_lines=numbered),
-                    user="Pick the clip.", max_tokens=1500, fake_name="clip")
     n = len(script["lines"])
+    try:
+        clip = ask_json(model=cfg["models"]["writer"], system=prompt("clip", min_s=lo, max_s=hi, numbered_lines=numbered),
+                        user="Pick the clip.", max_tokens=8000, fake_name="clip")
+    except Exception as e:  # the clip is a bonus; never lose the episode over it
+        print(f"  clip pick failed ({e}); using a default clip")
+        clip = fallback_clip(script, lo, hi)
     clip["start_index"] = max(0, min(int(clip["start_index"]), n - 1))
     clip["end_index"] = max(clip["start_index"], min(int(clip["end_index"]), n - 1))
     return clip
+
+
+def fallback_clip(script: dict, lo: int, hi: int) -> dict:
+    """Takes the opening story lines up to about the target length (2.6 words per second)."""
+    lines, words, end = script["lines"], 0, 0
+    target = (lo + hi) / 2 * 2.6
+    for i, ln in enumerate(lines):
+        words += len(ln["text"].split())
+        end = i
+        if words >= target:
+            break
+    return {"start_index": 0, "end_index": end, "hook_caption": script["title"][:60],
+            "post_caption": f"{script['title']} 🎧 Full episode: Med School BFF Daily on Spotify, link in bio. "
+                            + " ".join(script.get("hashtags", [])[:5])}

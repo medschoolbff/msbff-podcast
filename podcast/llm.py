@@ -56,6 +56,8 @@ def ask_json(*, model: str, system: str, user: str, max_tokens: int = 8000,
                     continue
                 break
             text = "".join(b.text for b in resp.content if getattr(b, "type", "") == "text")
+            if not text.strip():
+                raise LLMError(f"empty reply (stop_reason={resp.stop_reason}); usually max_tokens too low")
             return parse_json(text)
         except (json.JSONDecodeError, LLMError) as e:
             last_err = e

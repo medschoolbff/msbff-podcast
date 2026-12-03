@@ -57,7 +57,7 @@ def pick_stories(cfg: dict, items: list[dict], count: int = 4) -> list[dict]:
         raise SystemExit("No headlines found this week; check data/feeds.yaml.")
     listing = "\n".join(f"{i}. [{it['source']}] {it['title']} — {it['summary'][:200]}" for i, it in enumerate(items[:150]))
     result = ask_json(model=cfg["models"]["writer"], system=prompt("news", count=count),
-                      user=listing, max_tokens=2000, fake_name="news_picks")
+                      user=listing, max_tokens=8000, fake_name="news_picks")
     picks = []
     for p in result.get("picks", [])[:count]:
         if 0 <= p["index"] < len(items):
