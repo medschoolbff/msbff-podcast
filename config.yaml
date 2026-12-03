@@ -12,7 +12,7 @@ show:
     topic a day in plain language, plus a Sunday round-up of what's new in medicine.
     Jess and Dr. Kim are fictional, AI-voiced characters; scripts are AI-written, fact-checked and approved by Sarah Zubair, MD (@medschoolbff) before release. Fictional cases for education only. Not medical advice.
   author: "Sarah Zubair, MD"
-  owner_email: "YOUR_EMAIL@example.com"      # Apple + Spotify send verification here
+  owner_email: "medschoolbff@gmail.com"      # Apple + Spotify send verification here
   language: "en-us"
   category: "Education"
   subcategory: "Courses"
