@@ -1,0 +1,19 @@
+# Sources for the Sunday "what's new in medicine" episode.
+# Each must be a public RSS or Atom feed. Add or remove as you like.
+# If a feed stops working the episode still runs with the others.
+
+- {name: "FDA Press Announcements", url: "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"}
+- {name: "FDA Drug Safety Communications", url: "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/drug-safety-podcasts/rss.xml"}
+- {name: "CDC Newsroom", url: "https://tools.cdc.gov/api/v2/resources/media/132608.rss"}
+- {name: "CDC MMWR", url: "https://tools.cdc.gov/api/v2/resources/media/342778.rss"}
+- {name: "NIH News Releases", url: "https://www.nih.gov/news-releases/feed.xml"}
+- {name: "NEJM", url: "https://www.nejm.org/action/showFeed?jc=nejm&type=etoc&feed=rss"}
+- {name: "JAMA", url: "https://jamanetwork.com/rss/site_3/67.xml"}
+- {name: "The Lancet", url: "https://www.thelancet.com/rssfeed/lancet_current.xml"}
+- {name: "BMJ", url: "https://www.bmj.com/rss/recent.xml"}
+- {name: "American Family Physician", url: "https://www.aafp.org/journals/afp/rss.xml"}
+- {name: "AHA Newsroom", url: "https://newsroom.heart.org/rss"}
+- {name: "STAT News", url: "https://www.statnews.com/feed/"}
+- {name: "KFF Health News", url: "https://kffhealthnews.org/feed/"}
+- {name: "Nurse.org", url: "https://nurse.org/feed/"}
+- {name: "AAMC News", url: "https://www.aamc.org/rss/news.xml"}

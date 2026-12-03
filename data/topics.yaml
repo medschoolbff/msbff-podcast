@@ -1,0 +1,67 @@
+# Curriculum topic bank. The show works through these in order, one per weekday.
+# Add, remove or reorder freely. `angle` tells the writer what the episode should focus on.
+# `exams` is used for the episode description + hashtags.
+# Topics already posted on TikTok/IG were removed so the podcast stays new.
+
+- {id: sepsis, title: "Sepsis: the first hour", exams: [NCLEX, USMLE, PANCE], angle: "recognizing sepsis, cultures, antibiotics, fluids, lactate, when to escalate"}
+- {id: abg, title: "ABGs in 4 steps", exams: [NCLEX, USMLE, PANCE, MCAT], angle: "pH, CO2, bicarbonate, compensation, with a memorable method"}
+- {id: shock, title: "4 types of shock", exams: [NCLEX, USMLE, PANCE], angle: "hypovolemic, cardiogenic, distributive, obstructive: how each looks and what fixes it"}
+- {id: code-blue, title: "Your first code blue", exams: [NCLEX, USMLE, PANCE], angle: "roles, high-quality CPR, shockable vs not, what students can do"}
+- {id: hyperkalemia, title: "High potassium: protect, shift, remove", exams: [NCLEX, USMLE, PANCE], angle: "calcium to protect the heart, insulin + glucose to shift, ways to remove, pseudohyperkalemia"}
+- {id: heart-failure, title: "Heart failure: wet, dry, warm, cold", exams: [NCLEX, USMLE, PANCE], angle: "HFrEF vs HFpEF, diuretics, daily weights, the four pillars of guideline-directed therapy"}
+- {id: acs, title: "Chest pain: is it the heart?", exams: [NCLEX, USMLE, PANCE], angle: "acute coronary syndrome: EKG in 10 minutes, troponin, STEMI vs NSTEMI, first steps"}
+- {id: stroke, title: "Time is brain", exams: [NCLEX, USMLE, PANCE], angle: "stroke recognition (BE-FAST), last known well, why CT first, thrombolysis basics"}
+- {id: copd, title: "COPD flare: breathe, steroid, antibiotic?", exams: [NCLEX, USMLE, PANCE], angle: "COPD exacerbation: bronchodilators, steroids, when antibiotics, oxygen targets, BiPAP"}
+- {id: asthma, title: "Asthma attack: the quiet chest is scary", exams: [NCLEX, USMLE, PANCE], angle: "asthma exacerbation severity, albuterol, steroids, why a silent chest is an emergency"}
+- {id: pneumonia, title: "Pneumonia: where did they catch it?", exams: [NCLEX, USMLE, PANCE], angle: "community vs hospital acquired, severity scores, common bugs, antibiotics by setting"}
+- {id: pe, title: "The clot that reached the lungs", exams: [NCLEX, USMLE, PANCE], angle: "pulmonary embolism: symptoms, Wells score, CT angiogram, anticoagulation, massive PE"}
+- {id: aki, title: "AKI: before, in, or after the kidney?", exams: [NCLEX, USMLE, PANCE], angle: "acute kidney injury: prerenal, intrinsic, postrenal, nephrotoxins, when dialysis"}
+- {id: cirrhosis, title: "Cirrhosis complications", exams: [USMLE, PANCE, NCLEX], angle: "ascites, varices, hepatic encephalopathy and lactulose, SBP"}
+- {id: gi-bleed, title: "GI bleed: upper vs lower", exams: [NCLEX, USMLE, PANCE], angle: "recognizing upper vs lower GI bleeding, two large IVs, transfusion thresholds, PPI, scope"}
+- {id: pancreatitis, title: "Pancreatitis: gallstones + alcohol", exams: [NCLEX, USMLE, PANCE], angle: "diagnosis criteria, fluids, pain control, feeding early, causes"}
+- {id: hypoglycemia, title: "Low sugar: the rule of 15", exams: [NCLEX, USMLE, PANCE], angle: "recognizing hypoglycemia, treatment when awake vs not, why it happens in the hospital"}
+- {id: delirium, title: "Delirium is a medical emergency", exams: [NCLEX, USMLE, PANCE], angle: "delirium vs dementia, CAM, causes, prevention bundle, avoiding restraints and sedatives"}
+- {id: anaphylaxis, title: "Anaphylaxis: epinephrine first", exams: [NCLEX, USMLE, PANCE], angle: "recognition, IM epinephrine in the thigh, positioning, adjuncts, biphasic reactions"}
+- {id: blood-transfusion, title: "Blood transfusion safety", exams: [NCLEX, USMLE, PANCE], angle: "consent, two-person check, reaction types and what to do first"}
+- {id: anticoagulants, title: "Blood thinners, decoded", exams: [NCLEX, USMLE, PANCE], angle: "heparin, enoxaparin, warfarin, DOACs, monitoring and reversal agents"}
+- {id: antibiotics-101, title: "Antibiotics by bug", exams: [NCLEX, USMLE, PANCE], angle: "big antibiotic families, what they cover, classic side effects"}
+- {id: c-diff, title: "C. diff: the antibiotic hangover", exams: [NCLEX, USMLE, PANCE], angle: "risk factors, soap and water not sanitizer, testing, treatment"}
+- {id: isolation, title: "Contact, droplet, airborne", exams: [NCLEX, PANCE], angle: "precautions, which PPE, which infections, the order to don and doff"}
+- {id: pressure-injuries, title: "Pressure injuries: staging + prevention", exams: [NCLEX, PANCE], angle: "stages, turning, nutrition, moisture, Braden scale"}
+- {id: falls, title: "Fall prevention that actually works", exams: [NCLEX, PANCE], angle: "risk factors, meds that cause falls, bed alarms, what to do after a fall"}
+- {id: pain-meds, title: "Pain meds: the ladder", exams: [NCLEX, USMLE, PANCE], angle: "acetaminophen, NSAIDs, opioids, naloxone, monitoring sedation and breathing"}
+- {id: opioid-overdose, title: "Naloxone saves lives", exams: [NCLEX, USMLE, PANCE], angle: "recognizing overdose, naloxone, re-sedation, harm reduction"}
+- {id: thyroid, title: "Thyroid: too fast vs too slow", exams: [NCLEX, USMLE, PANCE, MCAT], angle: "hyper vs hypothyroid symptoms, labs, thyroid storm, myxedema coma"}
+- {id: adrenal, title: "Cortisol: Cushing vs Addison", exams: [USMLE, PANCE, NCLEX], angle: "too much vs too little cortisol, adrenal crisis, stress-dose steroids"}
+- {id: htn-emergency, title: "Blood pressure 210/120: urgency or emergency?", exams: [NCLEX, USMLE, PANCE], angle: "end-organ damage, why we lower slowly, common IV meds"}
+- {id: hypertension, title: "High blood pressure basics", exams: [NCLEX, USMLE, PANCE], angle: "measuring correctly, lifestyle, first-line medication classes"}
+- {id: diabetes-meds, title: "Diabetes pills + shots", exams: [NCLEX, USMLE, PANCE], angle: "metformin, SGLT2 inhibitors, GLP-1 receptor agonists, sulfonylureas, brand + generic"}
+- {id: glp1, title: "GLP-1s: Ozempic, Wegovy, Mounjaro", exams: [NCLEX, USMLE, PANCE], angle: "how they work, uses, side effects, what to watch in the hospital"}
+- {id: ekg-basics, title: "EKG in 5 boxes", exams: [NCLEX, USMLE, PANCE], angle: "rate, rhythm, axis basics, intervals, ST changes"}
+- {id: renal-physiology, title: "The nephron as a water park", exams: [USMLE, MCAT, PANCE], angle: "filtration, reabsorption, where diuretics act"}
+- {id: diuretics, title: "Diuretics: where they work", exams: [NCLEX, USMLE, PANCE], angle: "loop, thiazide, potassium-sparing, side effects, monitoring"}
+- {id: acid-base, title: "Acid-base made human", exams: [NCLEX, USMLE, PANCE, MCAT], angle: "metabolic vs respiratory, anion gap, compensation"}
+- {id: lab-values, title: "Lab values you must know", exams: [NCLEX, PANCE], angle: "CBC, BMP, coags: what's normal and what's urgent"}
+- {id: rapid-response, title: "When to call a rapid response", exams: [NCLEX, PANCE], angle: "warning signs, trusting your gut, what happens when you call"}
+- {id: acls-rhythms, title: "ACLS rhythms, simplified", exams: [NCLEX, USMLE, PANCE], angle: "VF, pulseless VT, asystole, PEA, the H's and T's"}
+- {id: pediatric-fever, title: "Fever in a newborn", exams: [NCLEX, USMLE, PANCE], angle: "why fever under 28 days is different, sepsis workup basics"}
+- {id: preeclampsia, title: "Preeclampsia + eclampsia", exams: [NCLEX, USMLE, PANCE], angle: "blood pressure in pregnancy, warning signs, magnesium sulfate monitoring"}
+- {id: postpartum-hemorrhage, title: "Postpartum hemorrhage", exams: [NCLEX, USMLE, PANCE], angle: "the 4 T's, fundal massage, uterotonics, escalation"}
+- {id: depression-suicide-screening, title: "Asking about suicide saves lives", exams: [NCLEX, USMLE, PANCE], angle: "how to ask directly, screening tools, safety planning, 988 lifeline"}
+- {id: psych-meds, title: "Psych meds + the dangerous syndromes", exams: [NCLEX, USMLE, PANCE], angle: "SSRIs, antipsychotics, lithium, serotonin syndrome vs NMS"}
+- {id: anemia, title: "Anemia by size", exams: [NCLEX, USMLE, PANCE, MCAT], angle: "microcytic, normocytic, macrocytic and their causes"}
+- {id: sickle-cell, title: "Sickle cell crisis", exams: [NCLEX, USMLE, PANCE], angle: "pain crisis, acute chest syndrome, fluids, oxygen, treating pain fast and respectfully"}
+- {id: neutropenic-fever, title: "Neutropenic fever: the clock starts now", exams: [NCLEX, USMLE, PANCE], angle: "why it's an emergency, antibiotics within the hour, precautions"}
+- {id: tumor-lysis, title: "Tumor lysis syndrome", exams: [USMLE, PANCE, NCLEX], angle: "the electrolyte pattern, prevention, kidney protection"}
+- {id: burns, title: "Burns: depth + fluids", exams: [NCLEX, USMLE, PANCE], angle: "burn depth, rule of nines, airway burns, fluid resuscitation concept"}
+- {id: head-injury, title: "Head injury red flags", exams: [NCLEX, USMLE, PANCE], angle: "GCS, Cushing's triad, increased intracranial pressure, when to scan"}
+- {id: spinal-cord, title: "Spinal cord injury basics", exams: [NCLEX, USMLE, PANCE], angle: "levels, neurogenic shock, autonomic dysreflexia"}
+- {id: med-safety, title: "The rights of medication safety", exams: [NCLEX, PANCE], angle: "rights of med admin, high-alert meds, look-alike sound-alike drugs"}
+- {id: hipaa, title: "HIPAA in real life", exams: [NCLEX, PANCE, USMLE], angle: "what counts as protected info, social media, elevators, minimum necessary"}
+- {id: informed-consent, title: "Informed consent", exams: [NCLEX, USMLE, PANCE], angle: "capacity vs competence, who can consent, emergencies, the nurse's role"}
+- {id: ethics, title: "Ethics: autonomy vs beneficence", exams: [USMLE, NCLEX, PANCE, MCAT], angle: "the four principles with real-feeling cases"}
+- {id: end-of-life, title: "Code status + goals of care", exams: [NCLEX, USMLE, PANCE], angle: "full code vs DNR vs comfort care, how to have the conversation"}
+- {id: study-methods, title: "How to study when there's too much", exams: [NCLEX, USMLE, PANCE, MCAT], angle: "active recall, spaced repetition, practice questions, avoiding burnout"}
+- {id: nclex-strategy, title: "NCLEX question strategy", exams: [NCLEX], angle: "ABCs, Maslow, safety first, select-all-that-apply tips, next-generation case studies"}
+- {id: usmle-strategy, title: "USMLE question strategy", exams: [USMLE], angle: "read the last line first, next best step, pattern recognition, test-day stamina"}
+- {id: mcat-strategy, title: "MCAT: thinking like the test", exams: [MCAT], angle: "passage strategy, science reasoning, timing"}

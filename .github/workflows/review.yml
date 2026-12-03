@@ -1,0 +1,102 @@
+# Dr. Sarah comments on a review issue:
+#   /approve           -> publish to the podcast feed (Spotify + Apple) and YouTube
+#   /redo <notes>      -> rewrite the same topic following her notes
+#   /reject            -> discard; the topic goes back in the queue
+# Only the repo owner's comments count.
+name: Review commands
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: podcast
+  cancel-in-progress: false
+
+jobs:
+  review:
+    if: >-
+      contains(github.event.issue.labels.*.name, 'episode-review') &&
+      github.event.comment.author_association == 'OWNER' &&
+      (startsWith(github.event.comment.body, '/approve') ||
+       startsWith(github.event.comment.body, '/reject') ||
+       startsWith(github.event.comment.body, '/redo'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE: ${{ github.event.issue.number }}
+      BODY: ${{ github.event.comment.body }}
+      ISSUE_BODY: ${{ github.event.issue.body }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+
+      - name: Find the draft
+        id: find
+        run: |
+          TAG=$(printf '%s' "$ISSUE_BODY" | grep -o 'tag:[A-Za-z0-9-]*' | head -1 | cut -d: -f2)
+          [ -z "$TAG" ] && { echo "no tag in issue"; exit 1; }
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          mkdir -p assets-dl && gh release download "$TAG" -D assets-dl
+          git config user.name "podcast-bot"
+          git config user.email "podcast-bot@users.noreply.github.com"
+
+      - name: Approve
+        if: startsWith(env.BODY, '/approve')
+        env:
+          TAG: ${{ steps.find.outputs.tag }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          python -m podcast publish --tag "$TAG" --assets assets-dl --summary summary.md
+          N=$(jq '.[-1].number' data/episodes.json)
+          gh release edit "$TAG" --prerelease=false --title "Episode $N: $(jq -r .title assets-dl/$TAG.json)" \
+            --notes "$(jq -r .description assets-dl/$TAG.json)"
+          git add data docs
+          git commit -m "Publish episode $N ($TAG)"
+          git pull --rebase && git push
+          gh issue comment "$ISSUE" --body-file summary.md
+          gh issue close "$ISSUE"
+
+      - name: Reject
+        if: startsWith(env.BODY, '/reject')
+        env:
+          TAG: ${{ steps.find.outputs.tag }}
+        run: |
+          python -m podcast reject --tag "$TAG"
+          gh release delete "$TAG" --yes --cleanup-tag
+          git add data/state.json
+          git commit -m "Reject $TAG" || true
+          git pull --rebase && git push
+          gh issue comment "$ISSUE" --body "🗑️ Discarded. The topic is back in the queue."
+          gh issue close "$ISSUE" --reason "not planned"
+
+      - name: Redo with notes
+        if: startsWith(env.BODY, '/redo')
+        env:
+          TAG: ${{ steps.find.outputs.tag }}
+        run: |
+          NOTES=$(printf '%s' "$BODY" | sed '1s#^/redo[[:space:]]*##')
+          TOPIC=$(jq -r .topic_id "assets-dl/$TAG.json")
+          KIND=$(jq -r .kind "assets-dl/$TAG.json")
+          python -m podcast reject --tag "$TAG"
+          gh release delete "$TAG" --yes --cleanup-tag
+          git add data/state.json
+          git commit -m "Redo $TAG" || true
+          git pull --rebase && git push
+          if [ "$KIND" = "news" ]; then
+            gh workflow run draft.yml -f kind=news -f feedback="$NOTES"
+          else
+            gh workflow run draft.yml -f topic="$TOPIC" -f feedback="$NOTES"
+          fi
+          gh issue comment "$ISSUE" --body "✍️ Rewriting with your notes. A new review issue will open in about 15 minutes."
+          gh issue close "$ISSUE" --reason "not planned"

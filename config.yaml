@@ -1,0 +1,66 @@
+# ─────────────────────────────────────────────────────────────
+#  Med School BFF Daily — show settings
+#  Change anything here; the pipeline reads it every night.
+# ─────────────────────────────────────────────────────────────
+
+show:
+  title: "Med School BFF Daily"
+  subtitle: "Medicine explained like a group chat, with Jess RN + Dr. Kim"
+  description: >-
+    A daily 10-minute episode for nursing, PA, NP, med and pre-health students.
+    Jess (a newer nurse) and Dr. Kim (a hospitalist) break down one high-yield
+    topic a day in plain language, plus a Sunday round-up of what's new in medicine.
+    Jess and Dr. Kim are fictional, AI-voiced characters; scripts are AI-written, fact-checked and approved by Sarah Zubair, MD (@medschoolbff) before release. Fictional cases for education only. Not medical advice.
+  author: "Sarah Zubair, MD"
+  owner_email: "YOUR_EMAIL@example.com"      # Apple + Spotify send verification here
+  language: "en-us"
+  category: "Education"
+  subcategory: "Courses"
+  explicit: false
+  website: "https://www.instagram.com/medschoolbff"
+  # Filled in automatically from the GitHub repo name if left blank:
+  site_url: ""
+
+schedule:
+  # Monday–Saturday = curriculum topic, Sunday = "what's new in medicine"
+  news_day: "Sunday"
+  timezone: "America/Chicago"
+
+episode:
+  target_minutes: 10
+  clip_seconds: [40, 60]       # min, max length of the TikTok/IG clip
+
+hosts:
+  jess:
+    name: "Jess"
+    role: "a newer step-down nurse, curious, funny, asks the questions listeners are thinking"
+    voice: "coral"             # OpenAI TTS voice
+    style: "Warm, upbeat, playful young nurse in her twenties. Natural conversational pace, a little laugh in her voice, never cartoonish."
+  kim:
+    name: "Dr. Kim"
+    role: "a hospitalist and Jess's work bestie who explains things like a human"
+    voice: "sage"
+    style: "Calm, warm, confident physician. Clear and unhurried, friendly with a little dry humor. Sounds like a favorite attending."
+
+models:
+  # Claude writes + fact-checks the script. OpenAI only does the voices.
+  writer: "claude-sonnet-5-5"
+  checker: "claude-opus-5-5"
+  web_search_tool: "web_search_20250305"
+  web_search_max_uses: 8
+  tts: "gpt-4o-mini-tts"
+
+audio:
+  gap_ms: 220                  # pause between speakers
+  intro: "assets/intro.mp3"    # optional; skipped if the file is missing
+  outro: "assets/outro.mp3"
+
+disclaimer: >-
+  Quick reminder: Jess, Dr. Kim and every patient in this show are fictional.
+  This is education, not medical advice. Always follow your hospital's protocols
+  and your provider's orders. See you tomorrow, bestie.
+
+publish:
+  youtube: true                # needs YOUTUBE_* secrets; skipped if missing
+  youtube_privacy: "public"    # public | unlisted | private
+  youtube_category_id: "27"    # Education
