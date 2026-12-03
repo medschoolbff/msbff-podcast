@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Med School BFF Daily</title>
+    <link>https://www.instagram.com/medschoolbff</link>
+    <atom:link href="https://medschoolbff.github.io/msbff-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en-us</language>
+    <description>A daily 10-minute episode for nursing, PA, NP, med and pre-health students. Jess (a newer nurse) and Dr. Kim (a hospitalist) break down one high-yield topic a day in plain language, plus a Sunday round-up of what&#x27;s new in medicine. Jess and Dr. Kim are fictional, AI-voiced characters; scripts are AI-written, fact-checked and approved by Sarah Zubair, MD (@medschoolbff) before release. Fictional cases for education only. Not medical advice.</description>
+    <itunes:subtitle>Medicine explained like a group chat, with Jess RN + Dr. Kim</itunes:subtitle>
+    <itunes:summary>A daily 10-minute episode for nursing, PA, NP, med and pre-health students. Jess (a newer nurse) and Dr. Kim (a hospitalist) break down one high-yield topic a day in plain language, plus a Sunday round-up of what&#x27;s new in medicine. Jess and Dr. Kim are fictional, AI-voiced characters; scripts are AI-written, fact-checked and approved by Sarah Zubair, MD (@medschoolbff) before release. Fictional cases for education only. Not medical advice.</itunes:summary>
+    <itunes:author>Sarah Zubair, MD</itunes:author>
+    <itunes:owner><itunes:name>Sarah Zubair, MD</itunes:name><itunes:email>medschoolbff@gmail.com</itunes:email></itunes:owner>
+    <itunes:image href="https://medschoolbff.github.io/msbff-podcast/cover.png"/>
+    <image><url>https://medschoolbff.github.io/msbff-podcast/cover.png</url><title>Med School BFF Daily</title><link>https://medschoolbff.github.io/msbff-podcast</link></image>
+    <itunes:category text="Education"><itunes:category text="Courses"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <lastBuildDate>Thu, 03 Dec 2026 07:32:04 -0600</lastBuildDate>
+
+  </channel>
+</rss>
